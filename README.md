@@ -1,3 +1,4 @@
+
 # CDAC DevOps Automation Project
 
 ## Overview
@@ -41,3 +42,6 @@ GitHub → Jenkins → Maven → Docker → Amazon ECR
 5. Automate CI/CD using Jenkins.
 6. Implement GitOps using Argo CD.
 7. Monitor infrastructure and applications.
+=======
+# cdac-devops-gitops1
+
