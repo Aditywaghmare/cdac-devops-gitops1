@@ -1,0 +1,31 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+.terraformrc
+terraform.rc
+
+# AWS credentials
+.aws/
+*.pem
+*.ppk
+
+# SSH private keys
+id_rsa
+id_ed25519
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Kubernetes secrets
+secrets.yaml
+secret.yaml
