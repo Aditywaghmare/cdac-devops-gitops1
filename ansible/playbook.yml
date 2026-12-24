@@ -1,0 +1,26 @@
+---
+- name: Configure CDAC DevOps Admin Server
+  hosts: control
+  become: yes
+
+  tasks:
+    - name: Update apt packages
+      apt:
+        update_cache: yes
+
+    - name: Install useful DevOps packages
+      apt:
+        name:
+          - git
+          - curl
+          - wget
+          - unzip
+        state: present
+
+    - name: Verify Git installation
+      command: git --version
+      register: git_version
+
+    - name: Display Git version
+      debug:
+        msg: "{{ git_version.stdout }}"

@@ -29,3 +29,4 @@ id_ed25519
 # Kubernetes secrets
 secrets.yaml
 secret.yaml
+ansible/inventory.ini
